@@ -1,0 +1,221 @@
+
+.cart-page {
+  min-height: 80vh;
+  padding: 60px 7%;
+  background: #fffaf5;
+}
+
+.cart-container {
+  max-width: 1200px;
+  margin: auto;
+}
+
+.cart-container h1 {
+  font-family: "Outfit", sans-serif;
+  font-size: 38px;
+  color: #202020;
+}
+
+.cart-subtitle {
+  color: #777;
+  margin-top: 8px;
+  margin-bottom: 35px;
+}
+
+.empty-cart {
+  text-align: center;
+  padding: 90px 20px;
+  background: white;
+  border-radius: 18px;
+}
+
+.empty-cart svg {
+  font-size: 55px;
+  color: #f97316;
+  margin-bottom: 20px;
+}
+
+.empty-cart h2 {
+  font-size: 24px;
+  margin-bottom: 10px;
+}
+
+.empty-cart p {
+  color: #777;
+}
+
+.cart-layout {
+  display: grid;
+  grid-template-columns: 1.7fr 1fr;
+  gap: 30px;
+  align-items: start;
+}
+
+.cart-items {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.cart-item {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  padding: 20px;
+  background: white;
+  border-radius: 16px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.04);
+}
+
+.cart-item img {
+  width: 110px;
+  height: 100px;
+  object-fit: cover;
+  border-radius: 12px;
+}
+
+.cart-item-info {
+  flex: 1;
+}
+
+.cart-item-info h3 {
+  font-size: 17px;
+  margin-bottom: 8px;
+}
+
+.cart-item-info p {
+  color: #f97316;
+  font-weight: 700;
+  margin-bottom: 12px;
+}
+
+.quantity-controls {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.quantity-controls button {
+  width: 30px;
+  height: 30px;
+  border: none;
+  border-radius: 8px;
+  background: #fff0e5;
+  color: #f97316;
+}
+
+.quantity-controls span {
+  font-weight: 700;
+}
+
+.cart-item-right {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 22px;
+}
+
+.cart-item-right strong {
+  font-size: 18px;
+}
+
+.remove-item {
+  border: none;
+  background: transparent;
+  color: #dc2626;
+  font-size: 15px;
+}
+
+.cart-summary {
+  padding: 28px;
+  background: white;
+  border-radius: 18px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05);
+}
+
+.cart-summary h2 {
+  font-family: "Outfit", sans-serif;
+  font-size: 23px;
+  margin-bottom: 25px;
+}
+
+.summary-row,
+.summary-total {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 20px;
+  color: #666;
+  font-size: 14px;
+}
+
+.summary-total {
+  padding-top: 20px;
+  border-top: 1px solid #eee;
+  color: #202020;
+  font-size: 18px;
+  font-weight: 700;
+}
+
+.summary-total strong {
+  color: #f97316;
+}
+
+.checkout-btn {
+  width: 100%;
+  padding: 16px;
+  border: none;
+  border-radius: 10px;
+  background: #f97316;
+  color: white;
+  font-weight: 700;
+  font-size: 15px;
+  transition: 0.3s;
+}
+
+.checkout-btn:hover {
+  background: #ea580c;
+  transform: translateY(-2px);
+}
+
+@media (max-width: 850px) {
+  .cart-layout {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 550px) {
+  .cart-page {
+    padding: 35px 5%;
+  }
+
+  .cart-container h1 {
+    font-size: 30px;
+  }
+
+  .cart-item {
+    gap: 12px;
+    padding: 13px;
+  }
+
+  .cart-item img {
+    width: 75px;
+    height: 80px;
+  }
+
+  .cart-item-info h3 {
+    font-size: 14px;
+  }
+
+  .cart-item-right strong {
+    font-size: 15px;
+  }
+
+  .quantity-controls {
+    gap: 9px;
+  }
+
+  .cart-summary {
+    padding: 22px;
+  }
+}

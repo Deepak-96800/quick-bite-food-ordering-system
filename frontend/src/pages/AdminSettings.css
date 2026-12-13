@@ -1,0 +1,145 @@
+.admin-settings-page {
+  padding: 30px;
+  max-width: 1100px;
+  margin: 0 auto;
+  color: #29231f;
+}
+
+.admin-settings-header {
+  margin-bottom: 30px;
+}
+
+.admin-settings-header h1 {
+  font-size: 30px;
+  margin-bottom: 8px;
+  color: #29231f;
+}
+
+.admin-settings-header p {
+  color: #777;
+  font-size: 15px;
+}
+
+.admin-settings-message {
+  padding: 14px 18px;
+  margin-bottom: 20px;
+  border-radius: 8px;
+  background: #fff1e8;
+  color: #b84b12;
+  font-weight: 600;
+}
+
+.admin-settings-form {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.admin-settings-section {
+  background: #fff;
+  padding: 25px;
+  border-radius: 12px;
+  border: 1px solid #eee5df;
+  box-shadow: 0 3px 12px rgba(0, 0, 0, 0.04);
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.admin-settings-section h2 {
+  grid-column: 1 / -1;
+  font-size: 20px;
+  margin: 0;
+  padding-bottom: 14px;
+  border-bottom: 1px solid #eee5df;
+}
+
+.admin-settings-section label {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  font-size: 14px;
+  font-weight: 600;
+  color: #51463f;
+}
+
+.admin-settings-section input,
+.admin-settings-section textarea {
+  width: 100%;
+  padding: 12px 14px;
+  border: 1px solid #ddd3cc;
+  border-radius: 7px;
+  font-size: 14px;
+  font-family: inherit;
+  outline: none;
+  box-sizing: border-box;
+  background: #fff;
+}
+
+.admin-settings-section input:focus,
+.admin-settings-section textarea:focus {
+  border-color: #ed6a24;
+  box-shadow: 0 0 0 3px rgba(237, 106, 36, 0.1);
+}
+
+.admin-settings-section textarea {
+  resize: vertical;
+}
+
+.admin-settings-toggle {
+  grid-column: 1 / -1;
+  flex-direction: row !important;
+  align-items: center;
+  gap: 12px !important;
+  cursor: pointer;
+}
+
+.admin-settings-toggle input {
+  width: 18px;
+  height: 18px;
+  accent-color: #ed6a24;
+}
+
+.admin-settings-form button {
+  align-self: flex-start;
+  padding: 13px 28px;
+  border: none;
+  border-radius: 8px;
+  background: #ed6a24;
+  color: white;
+  font-size: 15px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+.admin-settings-form button:hover {
+  background: #d95715;
+}
+
+.admin-settings-form button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.admin-settings-loading {
+  padding: 50px;
+  text-align: center;
+  color: #777;
+  font-size: 16px;
+}
+
+@media (max-width: 650px) {
+  .admin-settings-page {
+    padding: 20px 15px;
+  }
+
+  .admin-settings-section {
+    grid-template-columns: 1fr;
+    padding: 18px;
+  }
+
+  .admin-settings-header h1 {
+    font-size: 25px;
+  }
+}

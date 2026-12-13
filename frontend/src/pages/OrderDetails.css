@@ -1,0 +1,409 @@
+
+.order-details-page {
+  min-height: 100vh;
+  background: #f8f5f0;
+  padding: 45px 20px;
+}
+
+.order-details-container {
+  max-width: 950px;
+  margin: auto;
+}
+
+.order-back-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  color: #555;
+  text-decoration: none;
+  font-weight: 600;
+  margin-bottom: 30px;
+}
+
+.order-back-link:hover {
+  color: #f47721;
+}
+
+.details-heading {
+  margin-bottom: 30px;
+}
+
+.details-heading span {
+  color: #f47721;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+.details-heading h1 {
+  color: #252525;
+  font-size: 34px;
+  margin: 8px 0;
+}
+
+.details-heading p {
+  color: #777;
+  font-size: 14px;
+}
+
+.tracking-card {
+  background: white;
+  padding: 28px;
+  border-radius: 14px;
+  margin-bottom: 22px;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.04);
+}
+
+.tracking-card h2 {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  color: #252525;
+  font-size: 20px;
+  margin-bottom: 25px;
+}
+
+.tracking-card h2 svg {
+  color: #f47721;
+}
+
+.tracking-timeline {
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+}
+
+.tracking-step {
+  display: flex;
+  align-items: flex-start;
+  gap: 18px;
+  position: relative;
+  min-height: 85px;
+}
+
+.tracking-step:not(:last-child)::after {
+  content: "";
+  position: absolute;
+  left: 16px;
+  top: 34px;
+  width: 2px;
+  height: 50px;
+  background: #e5e5e5;
+}
+
+.tracking-step.completed:not(:last-child)::after {
+  background: #f47721;
+}
+
+.tracking-icon {
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  background: #eeeeee;
+  color: #999;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 18px;
+  flex-shrink: 0;
+  z-index: 1;
+}
+
+.tracking-step.completed .tracking-icon {
+  background: #fff0e4;
+  color: #f47721;
+}
+
+.tracking-info strong {
+  color: #333;
+  font-size: 15px;
+}
+
+.tracking-info p {
+  color: #999;
+  font-size: 13px;
+  margin-top: 5px;
+}
+
+.tracking-step.completed .tracking-info p {
+  color: #f47721;
+}
+
+.cancelled-message {
+  text-align: center;
+  padding: 25px 10px;
+  color: #dc3545;
+}
+
+.cancelled-message svg {
+  font-size: 35px;
+  margin-bottom: 12px;
+}
+
+.cancelled-message h3 {
+  margin-bottom: 8px;
+}
+
+.cancelled-message p {
+  color: #777;
+}
+
+.details-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+  padding: 18px 0;
+  border-bottom: 1px solid #eeeeee;
+}
+
+.details-item:last-child {
+  border-bottom: none;
+}
+
+.details-item h3 {
+  color: #333;
+  font-size: 16px;
+  margin-bottom: 7px;
+}
+
+.details-item p {
+  color: #888;
+  font-size: 14px;
+}
+
+.details-item strong {
+  color: #252525;
+}
+
+.tracking-card > h3 {
+  color: #333;
+  margin-bottom: 8px;
+}
+
+.tracking-card > p {
+  color: #777;
+  font-size: 14px;
+  line-height: 1.7;
+}
+
+.summary-row {
+  display: flex;
+  justify-content: space-between;
+  margin: 16px 0;
+  color: #777;
+  font-size: 14px;
+}
+
+.summary-row strong {
+  color: #333;
+}
+
+.total-row {
+  border-top: 1px solid #eeeeee;
+  padding-top: 18px;
+  margin-top: 20px;
+  font-size: 17px;
+  color: #252525;
+}
+
+.total-row strong {
+  color: #f47721;
+  font-size: 20px;
+}
+
+.payment-status {
+  background: #fff4e9;
+  padding: 14px;
+  border-radius: 8px;
+  margin-top: 20px;
+  color: #555;
+  font-size: 14px;
+}
+
+.payment-status strong {
+  color: #f47721;
+  margin-left: 5px;
+}
+
+.order-details-message {
+  text-align: center;
+  padding: 100px 20px;
+  color: #555;
+}
+
+.order-details-message a {
+  display: inline-block;
+  margin-top: 15px;
+  color: #f47721;
+}
+
+@media (max-width: 600px) {
+  .order-details-page {
+    padding: 25px 14px;
+  }
+
+  .details-heading h1 {
+    font-size: 27px;
+  }
+
+  .tracking-card {
+    padding: 20px 16px;
+  }
+
+  .tracking-card h2 {
+    font-size: 18px;
+  }
+}
+
+
+/* ============================= */
+/* CUSTOMER REVIEWS & RATINGS */
+/* ============================= */
+
+.reviews-card > h2 {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.reviews-card > h2 svg {
+  color: #f5a623;
+}
+
+.review-info {
+  color: #777;
+  font-size: 14px;
+  margin-top: 12px;
+}
+
+.review-item {
+  padding: 20px 0;
+  border-bottom: 1px solid #eee;
+}
+
+.review-item:last-of-type {
+  border-bottom: none;
+}
+
+.review-item h3 {
+  margin-bottom: 12px;
+  color: #292929;
+}
+
+.review-form > p {
+  color: #777;
+  font-size: 14px;
+  margin-bottom: 10px;
+}
+
+.rating-selector {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 16px;
+}
+
+.rating-star {
+  background: none;
+  border: none;
+  padding: 3px;
+  font-size: 27px;
+  cursor: pointer;
+  color: #d5d5d5;
+  transition: 0.2s;
+}
+
+.rating-star.active {
+  color: #f5a623;
+}
+
+.rating-star:hover {
+  transform: scale(1.15);
+}
+
+.review-form textarea {
+  width: 100%;
+  padding: 13px;
+  border: 1px solid #ddd;
+  border-radius: 9px;
+  resize: vertical;
+  font-family: inherit;
+  font-size: 14px;
+  outline: none;
+  box-sizing: border-box;
+}
+
+.review-form textarea:focus {
+  border-color: #f5a623;
+}
+
+.submit-review-button {
+  margin-top: 14px;
+  padding: 11px 22px;
+  background: #ff6b35;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.submit-review-button:hover {
+  background: #e95624;
+}
+
+.submit-review-button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.submitted-review {
+  padding: 14px;
+  background: #fffaf0;
+  border-radius: 9px;
+}
+
+.review-stars {
+  display: flex;
+  gap: 5px;
+  margin-bottom: 10px;
+  font-size: 18px;
+}
+
+.star-active {
+  color: #f5a623;
+}
+
+.star-inactive {
+  color: #d5d5d5;
+}
+
+.submitted-review p {
+  color: #555;
+  font-size: 14px;
+  margin-bottom: 10px;
+}
+
+.submitted-review span {
+  color: #27945b;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.review-message {
+  margin-top: 15px;
+  color: #27945b;
+  font-weight: 600;
+  font-size: 14px;
+}
+
+@media (max-width: 600px) {
+  .rating-star {
+    font-size: 24px;
+  }
+
+  .submit-review-button {
+    width: 100%;
+  }
+}

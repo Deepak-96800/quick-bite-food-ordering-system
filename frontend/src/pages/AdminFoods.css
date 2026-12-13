@@ -1,0 +1,278 @@
+
+.admin-foods-page {
+  min-height: 100vh;
+  padding: 40px;
+  background: #f5f7fb;
+}
+
+.admin-foods-header {
+  margin-bottom: 30px;
+}
+
+.admin-foods-header span {
+  color: #f07824;
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+.admin-foods-header h1 {
+  margin: 10px 0;
+  color: #222;
+  font-size: 34px;
+}
+
+.admin-foods-header p {
+  color: #777;
+}
+
+.admin-foods-form-card,
+.admin-foods-list-card {
+  margin-bottom: 30px;
+  padding: 28px;
+  background: #fff;
+  border-radius: 14px;
+  box-shadow: 0 4px 18px rgba(0, 0, 0, 0.05);
+}
+
+.admin-foods-form-card h2,
+.admin-foods-list-card h2 {
+  margin-bottom: 24px;
+  color: #222;
+  font-size: 22px;
+}
+
+.admin-foods-form-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+}
+
+.admin-foods-field {
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+}
+
+.admin-foods-field label {
+  color: #444;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.admin-foods-field input,
+.admin-foods-field select,
+.admin-foods-field textarea {
+  width: 100%;
+  padding: 13px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  outline: none;
+  font-size: 14px;
+  font-family: inherit;
+}
+
+.admin-foods-field input:focus,
+.admin-foods-field select:focus,
+.admin-foods-field textarea:focus {
+  border-color: #f07824;
+}
+
+.admin-foods-field textarea {
+  resize: vertical;
+}
+
+.admin-foods-full {
+  grid-column: 1 / -1;
+}
+
+.admin-foods-availability label {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: #444;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.admin-foods-availability input {
+  width: 17px;
+  height: 17px;
+  accent-color: #f07824;
+}
+
+.admin-foods-form-actions {
+  display: flex;
+  gap: 12px;
+  margin-top: 24px;
+}
+
+.admin-foods-submit,
+.admin-foods-cancel {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  padding: 13px 22px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.admin-foods-submit {
+  background: #f07824;
+  color: #fff;
+}
+
+.admin-foods-submit:hover {
+  background: #d96112;
+}
+
+.admin-foods-cancel {
+  background: #eee;
+  color: #444;
+}
+
+.admin-foods-error,
+.admin-foods-success {
+  margin-bottom: 20px;
+  padding: 14px;
+  border-radius: 8px;
+  font-size: 14px;
+}
+
+.admin-foods-error {
+  background: #ffe8e8;
+  color: #c62828;
+}
+
+.admin-foods-success {
+  background: #e7f8ed;
+  color: #218343;
+}
+
+.admin-foods-table-wrapper {
+  overflow-x: auto;
+}
+
+.admin-foods-table {
+  width: 100%;
+  border-collapse: collapse;
+  white-space: nowrap;
+}
+
+.admin-foods-table th,
+.admin-foods-table td {
+  padding: 17px 14px;
+  border-bottom: 1px solid #eee;
+  text-align: left;
+}
+
+.admin-foods-table th {
+  background: #fafafa;
+  color: #666;
+  font-size: 13px;
+}
+
+.admin-foods-table td {
+  color: #444;
+  font-size: 14px;
+}
+
+.admin-foods-product {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.admin-foods-product img,
+.admin-foods-no-image {
+  width: 48px;
+  height: 48px;
+  border-radius: 8px;
+  object-fit: cover;
+}
+
+.admin-foods-no-image {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #fff0e5;
+  font-size: 24px;
+}
+
+.admin-foods-status {
+  display: inline-block;
+  padding: 6px 11px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.admin-foods-status.available {
+  background: #e5f7eb;
+  color: #218343;
+}
+
+.admin-foods-status.unavailable {
+  background: #ffe8e8;
+  color: #c62828;
+}
+
+.admin-foods-actions {
+  display: flex;
+  gap: 9px;
+}
+
+.admin-foods-actions button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 34px;
+  height: 34px;
+  border: none;
+  border-radius: 7px;
+  cursor: pointer;
+}
+
+.admin-foods-edit {
+  background: #e8f1ff;
+  color: #1769aa;
+}
+
+.admin-foods-delete {
+  background: #ffe8e8;
+  color: #d93025;
+}
+
+.admin-foods-empty,
+.admin-foods-loading {
+  padding: 30px;
+  color: #777;
+  text-align: center;
+}
+
+@media (max-width: 700px) {
+  .admin-foods-page {
+    padding: 22px 15px;
+  }
+
+  .admin-foods-form-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .admin-foods-full {
+    grid-column: auto;
+  }
+
+  .admin-foods-form-card,
+  .admin-foods-list-card {
+    padding: 20px;
+  }
+
+  .admin-foods-header h1 {
+    font-size: 28px;
+  }
+}
