@@ -21,7 +21,10 @@ const authRoutes = require("./routes/auth");
 const app = express();
 
 app.use(cors({
-  origin: "http://localhost:5173",
+  origin: [
+    "http://localhost:5173",
+    "https://quick-bite-food-ordering-system.vercel.app",
+  ],
 }));
 
 app.use(express.json());
